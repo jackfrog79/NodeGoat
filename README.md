@@ -282,3 +282,5 @@ Upstream [OWASP/NodeGoat contributors](https://github.com/OWASP/NodeGoat/graphs/
 ## License
 
 Code licensed under the [Apache License v2.0](http://www.apache.org/licenses/LICENSE-2.0).
+
+<!-- Frogbot V3 fail-gate clean-PR test -->
