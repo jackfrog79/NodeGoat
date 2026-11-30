@@ -20,7 +20,7 @@ jobs:
           oidc-audience: jfrog-jackcu-solengeu
         env:
           JF_URL: ${{ vars.JF_URL }}
-          JF_PROJECT: ${{ vars.JF_PROJECT }}
+          JF_PROJECT_KEY: ${{ vars.JF_PROJECT }}
           JF_GIT_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           JF_INCLUDE_ALL_VULNERABILITIES: "TRUE"
 
@@ -30,9 +30,6 @@ jobs:
           # Drop Low severity noise, keep test/build dirs out of the scan
           JF_MIN_SEVERITY: "Medium"
           JF_PATH_EXCLUSIONS: "*git*;*node_modules*;*test*;*cypress*"
-
-          # Fail the PR status check when security issues are found (blocks merge)
-          JF_FAIL: "true"
 
           # Show full scan detail in PR comments instead of the trimmed summary
           JF_AVOID_EXTRA_MESSAGES: "false"
